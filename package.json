@@ -1,0 +1,10 @@
+{
+  "name": "mirevons",
+  "private": true,
+  "scripts": {
+    "dev": "serve . --listen 3000 --no-clipboard --no-port-switching"
+  },
+  "devDependencies": {
+    "serve": "^14.2.5"
+  }
+}

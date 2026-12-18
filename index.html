@@ -1,0 +1,686 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mirevons — AI Model Evaluation &amp; Performance</title>
+  <meta name="description" content="Mirevons is a workspace for model registration, benchmark management, evaluation records, and performance comparisons.">
+  <link rel="icon" href="favicon.png?v=1" type="image/png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css?v=21">
+  <link rel="preload" as="image" href="images/hero.jpg">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <a class="logo" href="#top" aria-label="Mirevons home">
+      <img src="images/logo.png" width="778" height="170" alt="">
+    </a>
+
+    <nav id="site-nav" class="nav" aria-label="Primary">
+      <a href="#top" data-nav="home" class="is-current">Home</a>
+      <a href="#about" data-nav="platform">Platform</a>
+      <a href="#usecases" data-nav="usecases">Use cases</a>
+      <a href="#plans" data-nav="plans">Plans</a>
+      <a href="#contact" data-nav="contact">Contact</a>
+    </nav>
+
+    <div class="header-actions">
+      <a class="phone" href="mailto:help@mirevons.net">
+        <span class="phone-icon" aria-hidden="true">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m4 7 8 6 8-6"/></svg>
+        </span>
+        help@mirevons.net
+      </a>
+      <a class="btn btn-sm" href="/product">
+        Mirevons Bench
+        <span class="btn-arrow" aria-hidden="true">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7"/><path d="M8 7h9v9"/></svg>
+        </span>
+      </a>
+      <button class="burger" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="site-nav">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" id="top">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <h1>Organize Model<br>Evaluation in One<br>Workspace</h1>
+          <p>Mirevons helps ML teams keep model assessments, benchmark records, evaluation results, and performance comparisons in one place.</p>
+          <a class="btn" href="#product">
+            Explore the platform
+            <span class="btn-arrow" aria-hidden="true">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7"/><path d="M8 7h9v9"/></svg>
+            </span>
+          </a>
+        </div>
+        <div class="hero-media">
+          <img src="images/hero-side.png" width="1000" height="1000" alt="A person working at a laptop on a desk">
+        </div>
+      </div>
+      <div class="container stats">
+        <div class="stat">
+          <strong>01</strong>
+          <span>Model registry for versions and projects</span>
+        </div>
+        <div class="stat">
+          <strong>02</strong>
+          <span>Benchmark definitions reused across runs</span>
+        </div>
+        <div class="stat">
+          <strong>03</strong>
+          <span>Metrics for quality, speed, and reliability</span>
+        </div>
+        <div class="stat">
+          <strong>04</strong>
+          <span>Comparison history kept with the review</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="about" id="about">
+      <div class="container">
+        <div class="about-grid">
+          <div class="about-copy">
+            <p class="eyebrow"><span class="dot" aria-hidden="true"></span> Product overview</p>
+            <h2>A workspace for how models are assessed</h2>
+            <p class="lede">ML teams evaluate models across quality, performance, reliability, and workload. Results often live in separate experiment files and reports, so comparisons and past reviews are hard to reconstruct. Mirevons is the shared record for model profiles, evaluation projects, benchmarks, test results, and comparison reports.</p>
+            <div class="roles" aria-label="Teams Mirevons is built for">
+              <span>MLOps teams</span>
+              <span>Evaluation specialists</span>
+              <span>Research leads</span>
+              <span>Model owners</span>
+            </div>
+            <p class="tagline">Every result stays tied to the model version that produced it.</p>
+            <a class="btn" href="#vision">
+              How the record works
+              <span class="btn-arrow" aria-hidden="true">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7"/><path d="M8 7h9v9"/></svg>
+              </span>
+            </a>
+          </div>
+          <figure class="about-photo">
+            <img src="images/about-overview.jpg" width="370" height="480" alt="Two people reviewing work together on a laptop">
+            <figcaption class="photo-badge">From benchmark run to review decision</figcaption>
+          </figure>
+        </div>
+
+        <div class="pillars" id="vision">
+          <article>
+            <span class="pillar-icon" aria-hidden="true">
+              <img src="images/icon-vision.png" width="50" height="50" alt="">
+            </span>
+            <h3>Our vision</h3>
+            <p>Make model assessment traceable, from the benchmark definition through the recorded result to the review decision.</p>
+          </article>
+          <article>
+            <span class="pillar-icon" aria-hidden="true">
+              <img src="images/icon-mission.png" width="50" height="50" alt="">
+            </span>
+            <h3>Our mission</h3>
+            <p>Give MLOps, evaluation, and research teams one place to keep runs, dataset references, metrics, and reviewer notes.</p>
+          </article>
+          <article>
+            <span class="pillar-icon" aria-hidden="true">
+              <img src="images/icon-attached.png" width="50" height="50" alt="">
+            </span>
+            <h3>What stays attached</h3>
+            <ul class="attach">
+              <li>Model and version</li>
+              <li>Benchmark configuration</li>
+              <li>Dataset reference</li>
+              <li>Metrics and reviewer notes</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="services" id="product">
+      <div class="container">
+        <div class="services-head">
+          <div>
+            <p class="eyebrow light"><span class="dot" aria-hidden="true"></span> The platform</p>
+            <h2>Everything an evaluation needs to stay comparable</h2>
+          </div>
+        </div>
+
+        <div class="cards" id="product-grid">
+          <article class="service-card" id="registry">
+            <div class="service-visual">
+              <div class="service-media">
+                <img src="images/card-registry.jpg" width="426" height="266" alt="Four colleagues with headsets reviewing a laptop together">
+              </div>
+              <span class="service-badge" aria-hidden="true">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="4" y="4" width="7" height="7" rx="1.5"/><rect x="13" y="4" width="7" height="7" rx="1.5"/><rect x="4" y="13" width="7" height="7" rx="1.5"/><rect x="13" y="13" width="7" height="7" rx="1.5"/></svg>
+              </span>
+            </div>
+            <h3>Model registration</h3>
+            <p>Keep model profiles and versions in one registry, then link them to the evaluation projects and benchmarks they are measured against.</p>
+          </article>
+
+          <article class="service-card" id="benchmarks">
+            <div class="service-visual">
+              <div class="service-media">
+                <img src="images/card-benchmark.jpg" width="426" height="266" alt="A team reviewing performance charts on a large monitor">
+              </div>
+              <span class="service-badge" aria-hidden="true">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M4 16V8M10 16V5M16 16v-6M4 16h16"/></svg>
+              </span>
+            </div>
+            <h3>Benchmark management</h3>
+            <p>Define benchmark configurations once and reuse them, so later runs stay comparable across model versions and workload conditions.</p>
+          </article>
+
+          <article class="service-card" id="records">
+            <div class="service-visual">
+              <div class="service-media">
+                <img src="images/card-records.jpg" width="426" height="266" alt="A team gathered around a laptop showing charts and dashboards">
+              </div>
+              <span class="service-badge" aria-hidden="true">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M7 4h10v16H7z"/><path d="M10 8h4M10 12h4M10 16h2"/></svg>
+              </span>
+            </div>
+            <h3>Evaluation records</h3>
+            <p>Store each run with its dataset reference, metric results, and reviewer notes, inside the evaluation project it belongs to.</p>
+          </article>
+
+          <article class="service-card" id="compare">
+            <div class="service-visual">
+              <div class="service-media">
+                <img src="images/card-compare.jpg" width="426" height="266" alt="Two people comparing a model diagram and a visualization on side-by-side monitors">
+              </div>
+              <span class="service-badge" aria-hidden="true">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 16V9M8 16V6M12 16v-4M16 16V7M20 16v-8"/></svg>
+              </span>
+            </div>
+            <h3>Performance comparison</h3>
+            <p>Compare recorded metrics across model versions and keep that comparison with the review history, instead of rebuilding it from scattered files.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="usecases" id="usecases">
+      <div class="container">
+        <div class="usecase-head">
+          <div>
+            <p class="eyebrow"><span class="dot" aria-hidden="true"></span> Use cases</p>
+            <h2>Built for the people who judge model performance</h2>
+          </div>
+          <p class="lede">One record, read three ways. Each role keeps a different part of the evaluation.</p>
+        </div>
+
+        <ol class="usecase-list">
+          <li class="usecase-row">
+            <span class="usecase-index">01</span>
+            <div class="usecase-copy">
+              <h3>ML engineers and MLOps</h3>
+              <p>Register a version, run it against a shared benchmark, and see whether the change improved the metrics you already track.</p>
+            </div>
+            <p class="usecase-path">
+              <span>Register</span>
+              <span>Benchmark</span>
+              <span>Compare</span>
+            </p>
+          </li>
+          <li class="usecase-row usecase-row-focus">
+            <span class="usecase-index">02</span>
+            <div class="usecase-copy">
+              <h3>Evaluation specialists</h3>
+              <p>Keep quality, reliability, and workload results together with the dataset reference and the notes from review.</p>
+            </div>
+            <p class="usecase-path">
+              <span>Quality</span>
+              <span>Reliability</span>
+              <span>Notes</span>
+            </p>
+          </li>
+          <li class="usecase-row usecase-row-quiet">
+            <span class="usecase-index">03</span>
+            <div class="usecase-copy">
+              <h3>Research leads and model owners</h3>
+              <p>Read a comparison of recorded results before deciding which version moves forward, and keep that decision with the run.</p>
+            </div>
+            <p class="usecase-path">
+              <span>Compare</span>
+              <span>Decide</span>
+              <span>Keep</span>
+            </p>
+          </li>
+        </ol>
+
+        <ul class="benefits">
+          <li class="benefit">
+            <h3>Organized records</h3>
+            <p>Benchmarks, runs, metrics, and reports follow one structure instead of living in separate experiment files.</p>
+          </li>
+          <li class="benefit">
+            <h3>Clearer comparisons</h3>
+            <p>Model versions are compared on metrics that were recorded under a known benchmark and dataset.</p>
+          </li>
+          <li class="benefit">
+            <h3>Traceable reviews</h3>
+            <p>The performance decision stays attached to the version, the run, and the reviewer notes.</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="testimonials" id="testimonials">
+      <div class="container">
+        <div class="testimonial-head">
+          <div>
+            <p class="eyebrow"><span class="dot" aria-hidden="true"></span> Testimonials</p>
+            <h2>From the people who judge the result</h2>
+          </div>
+          <p class="lede">From the roles that register, review, and decide.</p>
+        </div>
+        <div class="testimonial-scroller">
+          <button class="testimonial-arrow testimonial-prev" type="button" aria-label="Show previous testimonials">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 6 9 12l6 6"/></svg>
+          </button>
+          <div class="testimonial-grid" id="testimonial-track" tabindex="0">
+          <figure class="quote">
+            <blockquote>
+              <p>We stopped rebuilding the comparison from experiment files. The benchmark stays with the version.</p>
+            </blockquote>
+            <figcaption>
+              <img class="quote-photo" src="images/avatar-maya.png" width="50" height="50" alt="">
+              <span class="quote-who">
+                <strong>Maya Chen</strong>
+                <span>MLOps lead</span>
+              </span>
+            </figcaption>
+          </figure>
+          <figure class="quote quote-featured">
+            <blockquote>
+              <p>Quality, reliability, and the notes from review are on the run itself. I don’t collect them from three places.</p>
+            </blockquote>
+            <figcaption>
+              <img class="quote-photo" src="images/avatar-elena.png" width="50" height="50" alt="">
+              <span class="quote-who">
+                <strong>Elena Voss</strong>
+                <span>Evaluation specialist</span>
+              </span>
+            </figcaption>
+          </figure>
+          <figure class="quote">
+            <blockquote>
+              <p>The comparison is already recorded before we decide which version moves forward. The decision stays with the result.</p>
+            </blockquote>
+            <figcaption>
+              <img class="quote-photo" src="images/avatar-adrian.png" width="50" height="50" alt="">
+              <span class="quote-who">
+                <strong>Adrian Cole</strong>
+                <span>Research lead</span>
+              </span>
+            </figcaption>
+          </figure>
+          <figure class="quote">
+            <blockquote>
+              <p>A shared benchmark means the next version is measured the same way as the last one.</p>
+            </blockquote>
+            <figcaption>
+              <img class="quote-photo" src="images/avatar-4.jpg" width="96" height="96" alt="">
+              <span class="quote-who">
+                <strong>Noah Berg</strong>
+                <span>Model owner</span>
+              </span>
+            </figcaption>
+          </figure>
+          <figure class="quote quote-featured">
+            <blockquote>
+              <p>I can see which dataset a metric came from without opening another report.</p>
+            </blockquote>
+            <figcaption>
+              <img class="quote-photo" src="images/avatar-5.jpg" width="96" height="96" alt="">
+              <span class="quote-who">
+                <strong>Amina Rahman</strong>
+                <span>Benchmark lead</span>
+              </span>
+            </figcaption>
+          </figure>
+          <figure class="quote">
+            <blockquote>
+              <p>The review note stays on the run, so the reason for the decision is still there later.</p>
+            </blockquote>
+            <figcaption>
+              <img class="quote-photo" src="images/avatar-6.jpg" width="96" height="96" alt="">
+              <span class="quote-who">
+                <strong>Malik Jordan</strong>
+                <span>Evaluation lead</span>
+              </span>
+            </figcaption>
+          </figure>
+          </div>
+          <button class="testimonial-arrow testimonial-next" type="button" aria-label="Show next testimonials">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <section class="mini-cta" aria-label="Start a subscription">
+      <div class="container mini-cta-bar">
+        <p>A small evaluation team can start with <strong>10 models for $79 a month.</strong></p>
+        <a class="btn btn-sm" href="#contact" data-interest="Subscription plan">
+          Start subscription
+          <span class="btn-arrow" aria-hidden="true">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7"/><path d="M8 7h9v9"/></svg>
+          </span>
+        </a>
+      </div>
+    </section>
+
+    <section class="plans" id="plans">
+      <div class="container">
+        <div class="plans-head">
+          <div>
+            <p class="eyebrow"><span class="dot" aria-hidden="true"></span> Pricing</p>
+            <h2>A plan for the size of the evaluation work</h2>
+          </div>
+          <p class="lede">Monthly, per workspace. Each price covers registered models, evaluation projects, and seats.</p>
+        </div>
+        <div class="plan-grid">
+          <article class="price-card price-card-start">
+            <p class="price-kicker">Subscription</p>
+            <p class="price"><span>$79</span><small>/month</small></p>
+            <p class="price-note">A first shared record for a small evaluation team.</p>
+            <ul class="price-list">
+              <li>10 registered models</li>
+              <li>5 evaluation projects</li>
+              <li>5 user accounts</li>
+              <li>Shared benchmark definitions</li>
+              <li>Metric records on every run</li>
+            </ul>
+            <a class="price-cta" href="#contact" data-interest="Subscription plan">Start subscription</a>
+          </article>
+
+          <article class="price-card price-card-pro">
+            <p class="price-badge">Most chosen</p>
+            <p class="price-kicker">Professional</p>
+            <p class="price"><span>$249</span><small>/month</small></p>
+            <p class="price-note">Room to compare versions and read the history.</p>
+            <ul class="price-list">
+              <li>50 registered models</li>
+              <li>Unlimited evaluation projects</li>
+              <li>20 user accounts</li>
+              <li>Expanded benchmark records</li>
+              <li>Comparison tools</li>
+              <li>Performance analytics</li>
+            </ul>
+            <a class="price-cta" href="#contact" data-interest="Professional plan">Choose Professional</a>
+          </article>
+
+          <article class="price-card price-card-ent">
+            <p class="price-kicker">Enterprise</p>
+            <p class="price price-custom"><span>Custom</span></p>
+            <p class="price-note">Workspaces, reporting, and access for more than one group.</p>
+            <ul class="price-list">
+              <li>Models and projects sized to the org</li>
+              <li>Organizational workspaces</li>
+              <li>Advanced reporting</li>
+              <li>Access controls</li>
+              <li>A review of your evaluation setup</li>
+            </ul>
+            <a class="price-cta" href="#contact" data-interest="Enterprise plan">Talk to us</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="generator" id="generator">
+      <div class="container generator-grid">
+        <div class="generator-panel">
+          <p class="eyebrow"><span class="dot" aria-hidden="true"></span> Live demo</p>
+          <h2>Generate an evaluation demo</h2>
+          <p class="lede">Name the model you want to judge. A live model writes the demo as it goes: what to register, which benchmark to keep, which metrics to record, and how the next version should be compared.</p>
+          <form id="idea-form">
+            <div class="idea-chips" role="group" aria-label="Example models">
+              <button type="button" data-idea="A support assistant that answers from a product knowledge base">Assistant</button>
+              <button type="button" data-idea="A vision model that flags defects on a production line">Vision</button>
+              <button type="button" data-idea="A ranker that orders search results for a product catalog">Ranker</button>
+              <button type="button" data-idea="A speech model that transcribes support calls">Speech</button>
+            </div>
+            <label class="idea-field" for="idea-input">
+              Model or task
+              <textarea id="idea-input" name="idea" rows="4" maxlength="280" required placeholder="A vision model that flags defects on a production line"></textarea>
+            </label>
+            <div class="idea-actions">
+              <button class="btn" id="idea-submit" type="submit">
+                Generate demo
+                <span class="btn-arrow" aria-hidden="true">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7"/><path d="M8 7h9v9"/></svg>
+                </span>
+              </button>
+              <p class="idea-status" id="idea-status" role="status">The brief is written live. Check it before a real review.</p>
+            </div>
+          </form>
+        </div>
+        <article class="idea-brief is-idle" id="idea-brief" aria-live="polite" aria-busy="false">
+          <div class="idea-brief-top">
+            <p class="idea-live"><span class="dot" aria-hidden="true"></span> Evaluation brief</p>
+            <p id="idea-source">Waiting</p>
+          </div>
+          <h3 id="idea-title">Your demo idea appears here</h3>
+          <dl class="idea-lines">
+            <div>
+              <dt>Register</dt>
+              <dd data-key="register">The model version that goes on the record.</dd>
+            </div>
+            <div>
+              <dt>Benchmark</dt>
+              <dd data-key="benchmark">The shared set the next run must use.</dd>
+            </div>
+            <div>
+              <dt>Metrics</dt>
+              <dd data-key="metrics">What the evaluation record should store.</dd>
+            </div>
+            <div>
+              <dt>Compare</dt>
+              <dd data-key="compare">How this version is set beside the last one.</dd>
+            </div>
+            <div>
+              <dt>Review</dt>
+              <dd data-key="review">The note a reviewer leaves on the run.</dd>
+            </div>
+          </dl>
+          <p class="idea-raw" id="idea-raw" hidden></p>
+        </article>
+      </div>
+    </section>
+
+    <section class="contact" id="contact">
+      <div class="container contact-grid">
+        <div class="contact-copy">
+          <p class="eyebrow"><span class="dot" aria-hidden="true"></span> Contact</p>
+          <h2>Tell us what you need to evaluate</h2>
+          <p class="lede">Share the models, benchmarks, or review process you want in one workspace. We’ll follow up about a demo.</p>
+          <ul class="contact-points">
+            <li>
+              <span class="c-icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m4 7 8 6 8-6"/></svg>
+              </span>
+              <p>
+                <strong>Email</strong>
+                <a href="mailto:help@mirevons.net">help@mirevons.net</a>
+              </p>
+            </li>
+            <li>
+              <span class="c-icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8"/><path d="M12 8v4l2.5 2"/></svg>
+              </span>
+              <p>
+                <strong>Reply time</strong>
+                <span>Within one business day</span>
+              </p>
+            </li>
+            <li>
+              <span class="c-icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M4 18V8l8-4 8 4v10"/><path d="M9 18v-5h6v5"/></svg>
+              </span>
+              <p>
+                <strong>Built for</strong>
+                <span>MLOps, evaluation, and research teams</span>
+              </p>
+            </li>
+          </ul>
+          <div class="mosaic" aria-hidden="true">
+            <img src="images/contact-1.jpg" width="426" height="266" alt="">
+            <img src="images/contact-2.jpg" width="140" height="118" alt="">
+            <img src="images/contact-3.jpg" width="140" height="118" alt="">
+          </div>
+        </div>
+
+        <div class="form-card" id="quote-card">
+          <form id="quote-form" novalidate>
+            <div class="form-head">
+              <h3>Request a demo</h3>
+              <p>We usually reply within one business day.</p>
+            </div>
+            <div class="fields">
+              <label class="hp" aria-hidden="true">Website
+                <input type="text" name="website" tabindex="-1" autocomplete="off">
+              </label>
+              <label>
+                <span>Full name</span>
+                <input type="text" name="name" autocomplete="name" required maxlength="80" aria-describedby="err-name">
+                <small class="field-error" id="err-name"></small>
+              </label>
+              <label>
+                <span>Company</span>
+                <input type="text" name="company" autocomplete="organization" required maxlength="80" aria-describedby="err-company">
+                <small class="field-error" id="err-company"></small>
+              </label>
+              <label>
+                <span>Work email</span>
+                <input type="email" name="email" autocomplete="email" inputmode="email" required maxlength="120" aria-describedby="err-email">
+                <small class="field-error" id="err-email"></small>
+              </label>
+              <label>
+                <span>Interest</span>
+                <select name="interest" id="interest" required aria-describedby="err-interest">
+                  <option value="">Select a topic</option>
+                  <option>Model registration</option>
+                  <option>Benchmark management</option>
+                  <option>Evaluation tracking</option>
+                  <option>Performance comparison</option>
+                  <option>Subscription plan</option>
+                  <option>Professional plan</option>
+                  <option>Enterprise plan</option>
+                  <option>Workspace demo</option>
+                </select>
+                <small class="field-error" id="err-interest"></small>
+              </label>
+              <label class="full">
+                <span>What are you evaluating?</span>
+                <textarea name="message" required maxlength="1000" placeholder="Models, benchmarks, datasets, or the review process…" aria-describedby="err-message"></textarea>
+                <small class="field-error" id="err-message"></small>
+              </label>
+            </div>
+            <button class="btn btn-block" type="submit">
+              Send request
+              <span class="btn-arrow" aria-hidden="true">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7"/><path d="M8 7h9v9"/></svg>
+              </span>
+            </button>
+            <p class="fine">No spam. We only use this to reply about your workspace.</p>
+          </form>
+          <div class="form-success" role="status" hidden>
+            <div class="success-mark" aria-hidden="true">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 5 5L20 7"/></svg>
+            </div>
+            <h3>Request ready</h3>
+            <p>Thanks, <strong data-who></strong>. Email this demo request about <strong data-what></strong> and we’ll follow up about a workspace.</p>
+            <div class="success-actions">
+              <button class="btn" type="button" data-mailto>
+                Email this request
+                <span class="btn-arrow" aria-hidden="true">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7"/><path d="M8 7h9v9"/></svg>
+                </span>
+              </button>
+              <button class="btn-ghost" type="button" data-reset>Send another</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <section class="footer-cta" aria-labelledby="footer-cta-title">
+        <div class="footer-cta-copy">
+          <p class="eyebrow"><span class="dot" aria-hidden="true"></span> Workspace</p>
+          <h2 id="footer-cta-title">See the next review on one record</h2>
+          <p>Bring a model version, a benchmark, and the review you already run. We’ll show the workspace around that.</p>
+          <a class="btn" href="#contact" data-interest="Workspace demo">
+            Request a demo
+            <span class="btn-arrow" aria-hidden="true">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7"/><path d="M8 7h9v9"/></svg>
+            </span>
+          </a>
+        </div>
+        <figure class="footer-cta-media">
+          <img src="images/cta-workspace.jpg" width="1000" height="1000" alt="A person with a headset working at a laptop and taking notes">
+        </figure>
+      </section>
+    </div>
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a class="logo" href="#top" aria-label="Mirevons home">
+          <img src="images/logo-on-dark.png" width="778" height="170" alt="">
+        </a>
+        <p>An evaluation workspace for teams who need model versions, benchmarks, results, and comparisons in one record.</p>
+        <div class="socials">
+          <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M6.5 9H4V20h2.5V9zM5.2 4A1.6 1.6 0 1 0 5.2 7.2 1.6 1.6 0 0 0 5.2 4zM20 20h-2.5v-5.6c0-1.6-.6-2.6-2-2.6-1 0-1.6.7-1.9 1.4-.1.2-.1.6-.1.9V20H11V9h2.4v1.5c.4-.7 1.4-1.8 3.4-1.8 2.4 0 4.2 1.6 4.2 5.1V20z"/></svg>
+          </a>
+          <a href="https://x.com" target="_blank" rel="noopener noreferrer" aria-label="X">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M14.7 10.3 22 2h-2.2l-6.1 7L8.8 2H2l7.8 11.1L2 22h2.2l6.7-7.7L15.2 22H22l-7.3-11.7z"/></svg>
+          </a>
+          <a href="https://github.com" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-3.2 19.5c.5.1.7-.2.7-.5v-1.7c-2.8.6-3.4-1.2-3.4-1.2-.4-1.1-1.1-1.4-1.1-1.4-.9-.6.1-.6.1-.6 1 .1 1.5 1 1.5 1 .9 1.5 2.4 1.1 3 .8.1-.6.4-1.1.6-1.3-2.2-.3-4.6-1.1-4.6-5a3.9 3.9 0 0 1 1-2.7 3.6 3.6 0 0 1 .1-2.6s.8-.3 2.8 1a9.6 9.6 0 0 1 5 0c2-1.3 2.8-1 2.8-1a3.6 3.6 0 0 1 .1 2.6 3.9 3.9 0 0 1 1 2.7c0 3.9-2.4 4.7-4.6 5 .4.3.7.9.7 1.9v2.8c0 .3.2.6.7.5A10 10 0 0 0 12 2z"/></svg>
+          </a>
+        </div>
+      </div>
+      <div>
+        <h3>Platform</h3>
+        <a href="#about">Product overview</a>
+        <a href="#vision">Evaluation record</a>
+        <a href="#usecases">Use cases</a>
+        <a href="#testimonials">Testimonials</a>
+        <a href="#plans">Plans</a>
+        <a href="#generator">Demo ideas</a>
+      </div>
+      <div>
+        <h3>Product</h3>
+        <a href="#registry">Model registration</a>
+        <a href="#benchmarks">Benchmark management</a>
+        <a href="#records">Evaluation records</a>
+        <a href="#compare">Performance comparison</a>
+        <a href="#generator">Demo idea generator</a>
+      </div>
+      <div class="footer-contact">
+        <h3>Get in touch</h3>
+        <a href="mailto:help@mirevons.net">help@mirevons.net</a>
+        <p>Replies within one business day</p>
+        <p>mirevons.net</p>
+      </div>
+    </div>
+    <div class="container footer-base">
+      <p>© 2026 Mirevons. All rights reserved.</p>
+      <p>AI model evaluation and performance management.</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js?v=13"></script>
+</body>
+</html>
