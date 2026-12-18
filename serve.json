@@ -1,0 +1,8 @@
+{
+  "cleanUrls": true,
+  "trailingSlash": false,
+  "redirects": [
+    { "source": "/bench.html", "destination": "/product", "type": 301 },
+    { "source": "/product.html", "destination": "/product", "type": 301 }
+  ]
+}
