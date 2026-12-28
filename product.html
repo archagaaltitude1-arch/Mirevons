@@ -3,13 +3,14 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Mirevons Bench — Model evaluation workspace</title>
-  <meta name="description" content="Mirevons Bench is the workspace where ML teams keep model assessments, benchmark records, evaluation results, and performance comparisons in one place.">
+  <title>Mirevons Product — AI Model Evaluation &amp; Performance Platform</title>
+  <meta name="description" content="Mirevons is a centralized PHP/Laravel and SQL workspace for model registration, benchmark management, evaluation records, and traceable performance comparisons.">
   <link rel="icon" href="favicon.png?v=1" type="image/png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/styles.css?v=21">
+  <link rel="stylesheet" href="css/product.css?v=1">
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
@@ -47,87 +48,650 @@
   </header>
 
   <main id="main">
-    <section class="hero bench-hero" id="top">
-      <div class="container hero-grid">
-        <div class="hero-copy">
-          <p class="eyebrow light"><span class="dot" aria-hidden="true"></span> Product</p>
-          <h1>Mirevons Bench</h1>
-          <p>The workspace where ML teams keep model assessments, benchmark records, evaluation results, and performance comparisons in one place.</p>
-          <a class="btn" href="index.html#contact">
-            Request a demo
-            <span class="btn-arrow" aria-hidden="true">
-              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7"/><path d="M8 7h9v9"/></svg>
-            </span>
-          </a>
+    <!-- Section 1: Product Hero -->
+    <section class="hero product-hero" id="top">
+      <div class="container product-hero-grid">
+        <div class="product-hero-copy">
+          <p class="p-mono p-eyebrow is-light"><span class="dot" aria-hidden="true"></span> AI MODEL EVALUATION PLATFORM</p>
+          <h1>Organize Model Assessments, Benchmarks &amp; Traceable Comparisons</h1>
+          <p>Mirevons is a centralized PHP/Laravel and SQL workspace for ML engineers, MLOps teams, evaluation specialists, and model owners to manage model versions, benchmark configurations, recorded metrics, and review decisions.</p>
+          <div class="product-hero-actions">
+            <a class="btn" href="https://client.mirevons.net/" target="_blank" rel="noopener noreferrer">
+              Launch Workspace
+              <span class="btn-arrow" aria-hidden="true">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7"/><path d="M8 7h9v9"/></svg>
+              </span>
+            </a>
+            <a class="btn-outline-light" href="#architecture">Explore Architecture</a>
+          </div>
         </div>
-        <div class="hero-media">
-          <img src="images/hero-side.png" width="1000" height="1000" alt="A person working at a laptop on a desk">
+
+        <aside class="hero-workspace-card" aria-label="Illustrative workspace preview">
+          <div class="hw-topbar">
+            <div class="hw-dots" aria-hidden="true"><span></span><span></span><span></span></div>
+            <span class="p-badge p-badge-sample">Illustrative sample data</span>
+          </div>
+
+          <div class="hw-block">
+            <div class="hw-block-head">
+              <span class="p-mono">Model Version Registry</span>
+              <span class="hw-pill hw-pill-ok">In Review</span>
+            </div>
+            <div class="hw-row">
+              <strong>mv-chat-instruct · v2.4.1</strong>
+              <span>Owner: MLOps Core</span>
+            </div>
+            <div class="hw-row">
+              <span>Project: Support-QA-Eval</span>
+              <span>Dataset: ds-support-v3</span>
+            </div>
+          </div>
+
+          <div class="hw-block">
+            <div class="hw-block-head">
+              <span class="p-mono">Benchmark Run Status</span>
+              <span class="hw-pill">Recorded</span>
+            </div>
+            <div class="hw-row">
+              <strong>Suite: Enterprise-QA-Bench</strong>
+              <span>Run #418</span>
+            </div>
+          </div>
+
+          <div class="hw-block">
+            <div class="hw-block-head">
+              <span class="p-mono">Comparative Metric Snapshot</span>
+              <span>v2.4.1 vs v2.3.0</span>
+            </div>
+            <div class="hw-metrics">
+              <div class="hw-metric">
+                <span>Quality</span>
+                <strong>91.4%</strong>
+              </div>
+              <div class="hw-metric">
+                <span>P95 Latency</span>
+                <strong>184 ms</strong>
+              </div>
+              <div class="hw-metric">
+                <span>Error Rate</span>
+                <strong>0.6%</strong>
+              </div>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- Section 2: Product Application Preview (Illustrative) -->
+    <section class="p-section" id="preview" aria-labelledby="preview-title">
+      <div class="container">
+        <div class="p-head">
+          <div>
+            <p class="p-mono p-eyebrow"><span class="dot" aria-hidden="true"></span> Application Preview</p>
+            <h2 id="preview-title">Structured views across models, runs, and comparisons</h2>
+          </div>
+          <p class="p-head-copy">Inspect how Mirevons keeps model versions, benchmark run records, and side-by-side comparisons connected in one workspace.</p>
+        </div>
+
+        <div class="preview-shell">
+          <div class="preview-bar">
+            <div class="preview-tabs" role="tablist" aria-label="Application preview views">
+              <button class="preview-tab" type="button" role="tab" id="tab-registry" aria-selected="true" aria-controls="panel-registry" tabindex="0">Model &amp; Version Registry</button>
+              <button class="preview-tab" type="button" role="tab" id="tab-runs" aria-selected="false" aria-controls="panel-runs" tabindex="-1">Benchmark Run Log</button>
+              <button class="preview-tab" type="button" role="tab" id="tab-compare" aria-selected="false" aria-controls="panel-compare" tabindex="-1">Version Comparison View</button>
+            </div>
+            <span class="p-badge p-badge-sample-dark">Illustrative interface preview — sample data shown</span>
+          </div>
+
+          <div class="preview-panel" role="tabpanel" id="panel-registry" aria-labelledby="tab-registry">
+            <div class="table-wrap">
+              <table class="p-table">
+                <thead>
+                  <tr>
+                    <th>Model Profile</th>
+                    <th>Version Tag</th>
+                    <th>Owner</th>
+                    <th>Linked Project</th>
+                    <th>Status</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td><strong>mv-chat-instruct</strong></td>
+                    <td><code>v2.4.1</code></td>
+                    <td>MLOps Core</td>
+                    <td>Support-QA-Eval</td>
+                    <td><span class="status-chip is-green">Approved</span></td>
+                  </tr>
+                  <tr>
+                    <td><strong>mv-chat-instruct</strong></td>
+                    <td><code>v2.5.0-rc1</code></td>
+                    <td>MLOps Core</td>
+                    <td>Support-QA-Eval</td>
+                    <td><span class="status-chip">In Review</span></td>
+                  </tr>
+                  <tr>
+                    <td><strong>mv-doc-extractor</strong></td>
+                    <td><code>v1.8.2</code></td>
+                    <td>Applied Eval</td>
+                    <td>Invoice-Extraction-Q3</td>
+                    <td><span class="status-chip is-neutral">Archived</span></td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+
+          <div class="preview-panel" role="tabpanel" id="panel-runs" aria-labelledby="tab-runs" hidden>
+            <div class="table-wrap">
+              <table class="p-table">
+                <thead>
+                  <tr>
+                    <th>Benchmark Suite</th>
+                    <th>Dataset Reference</th>
+                    <th>Environment</th>
+                    <th>Run Date</th>
+                    <th>Status</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td><strong>Enterprise-QA-Bench</strong></td>
+                    <td><code>ds-support-v3</code></td>
+                    <td>Staging-Eval-01</td>
+                    <td>2026-04-12</td>
+                    <td><span class="status-chip is-green">Verified</span></td>
+                  </tr>
+                  <tr>
+                    <td><strong>Structured-JSON-Suite</strong></td>
+                    <td><code>ds-schema-pack-24</code></td>
+                    <td>Staging-Eval-02</td>
+                    <td>2026-04-10</td>
+                    <td><span class="status-chip">Logged</span></td>
+                  </tr>
+                  <tr>
+                    <td><strong>Policy-Safety-Checks</strong></td>
+                    <td><code>ds-guardrails-v2</code></td>
+                    <td>Review-Env-A</td>
+                    <td>2026-04-08</td>
+                    <td><span class="status-chip is-green">Verified</span></td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+
+          <div class="preview-panel" role="tabpanel" id="panel-compare" aria-labelledby="tab-compare" hidden>
+            <div class="compare-grid">
+              <article class="compare-card">
+                <div class="compare-card-head">
+                  <h3>mv-chat-instruct · v2.3.0</h3>
+                  <span class="status-chip is-neutral">Baseline</span>
+                </div>
+                <dl class="compare-kv">
+                  <div><dt>Quality Score</dt><dd>88.2%</dd></div>
+                  <div><dt>Accuracy</dt><dd>86.9%</dd></div>
+                  <div><dt>P95 Latency</dt><dd>212 ms</dd></div>
+                  <div><dt>Throughput</dt><dd>41 req/s</dd></div>
+                  <div><dt>Error Rate</dt><dd>1.1%</dd></div>
+                </dl>
+                <p class="compare-note"><strong>Reviewer note:</strong> Stable baseline on ds-support-v3; higher tail latency on multi-turn prompts.</p>
+              </article>
+
+              <article class="compare-card">
+                <div class="compare-card-head">
+                  <h3>mv-chat-instruct · v2.4.1</h3>
+                  <span class="status-chip is-green">Candidate</span>
+                </div>
+                <dl class="compare-kv">
+                  <div><dt>Quality Score</dt><dd>91.4%</dd></div>
+                  <div><dt>Accuracy</dt><dd>90.3%</dd></div>
+                  <div><dt>P95 Latency</dt><dd>184 ms</dd></div>
+                  <div><dt>Throughput</dt><dd>47 req/s</dd></div>
+                  <div><dt>Error Rate</dt><dd>0.6%</dd></div>
+                </dl>
+                <p class="compare-note"><strong>Reviewer note:</strong> Improved accuracy and reduced error rate across structured extraction cases; approved for release tracking.</p>
+              </article>
+            </div>
+          </div>
         </div>
       </div>
     </section>
 
-    <section class="services" id="product">
-      <div class="container">
-        <div class="services-head">
-          <div>
-            <p class="eyebrow light"><span class="dot" aria-hidden="true"></span> What Bench keeps</p>
-            <h2>One record from the benchmark to the review</h2>
+    <!-- Section 3: Product Overview -->
+    <section class="p-section" id="overview" aria-labelledby="overview-title">
+      <div class="container overview-grid">
+        <div>
+          <p class="p-mono p-eyebrow"><span class="dot" aria-hidden="true"></span> Product Overview</p>
+          <h2 id="overview-title">Replace scattered evaluation files with one connected record</h2>
+          <p class="lede">When evaluation results live in separate spreadsheets, notebooks, and ad-hoc reports, teams struggle to compare model versions or reconstruct why a release decision was made. Mirevons keeps the model, benchmark configuration, dataset reference, metrics, and reviewer notes together.</p>
+
+          <div class="overview-outcomes">
+            <article class="outcome-card">
+              <h3>Organized Records</h3>
+              <p>Keep model profiles, versions, evaluation projects, and run logs in one relational workspace.</p>
+            </article>
+            <article class="outcome-card">
+              <h3>Clearer Comparisons</h3>
+              <p>Compare recorded quality, speed, and reliability metrics across versions without rebuilding tables.</p>
+            </article>
+            <article class="outcome-card">
+              <h3>Traceable Reviews</h3>
+              <p>Attach reviewer comments, metric corrections, and approval decisions directly to the run.</p>
+            </article>
           </div>
         </div>
 
-        <div class="cards">
-          <article class="service-card" id="registry">
-            <div class="service-visual">
-              <div class="service-media">
-                <img src="images/card-registry.jpg" width="426" height="266" alt="Four colleagues with headsets reviewing a laptop together">
+        <aside class="attached-panel" aria-labelledby="attached-title">
+          <p class="p-mono p-eyebrow is-light"><span class="dot" aria-hidden="true"></span> Core Record Entities</p>
+          <h3 id="attached-title">Four entities attached to every evaluation record</h3>
+          <p>Every recorded evaluation run links these four primary entities so historical reviews remain complete.</p>
+          <div class="entity-list">
+            <div class="entity-item">
+              <span class="entity-num">01</span>
+              <div>
+                <strong>Model &amp; Version</strong>
+                <span>Model profile, version tag, owner, and linked evaluation project.</span>
               </div>
-              <span class="service-badge" aria-hidden="true">
-                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="4" y="4" width="7" height="7" rx="1.5"/><rect x="13" y="4" width="7" height="7" rx="1.5"/><rect x="4" y="13" width="7" height="7" rx="1.5"/><rect x="13" y="13" width="7" height="7" rx="1.5"/></svg>
-              </span>
             </div>
-            <h3>Model registration</h3>
-            <p>Keep model profiles and versions in one registry, then link them to the evaluation projects and benchmarks they are measured against.</p>
+            <div class="entity-item">
+              <span class="entity-num">02</span>
+              <div>
+                <strong>Benchmark Configuration</strong>
+                <span>Reusable benchmark suite, test criteria, and expected conditions.</span>
+              </div>
+            </div>
+            <div class="entity-item">
+              <span class="entity-num">03</span>
+              <div>
+                <strong>Dataset Reference</strong>
+                <span>Named dataset reference and version context used during assessment.</span>
+              </div>
+            </div>
+            <div class="entity-item">
+              <span class="entity-num">04</span>
+              <div>
+                <strong>Metrics &amp; Reviewer Notes</strong>
+                <span>Recorded accuracy, quality, latency, throughput, error rates, and sign-off notes.</span>
+              </div>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- Section 4: Core Product Modules -->
+    <section class="p-section p-section-dark" id="modules" aria-labelledby="modules-title">
+      <div class="container">
+        <div class="p-head">
+          <div>
+            <p class="p-mono p-eyebrow is-light"><span class="dot" aria-hidden="true"></span> Core Product Modules</p>
+            <h2 id="modules-title">Five connected modules for evaluation management</h2>
+          </div>
+          <p class="p-head-copy">Built as a structured PHP/Laravel and SQL web application for organizing evaluation workflows, records, and governance.</p>
+        </div>
+
+        <div class="modules-grid">
+          <article class="module-card">
+            <h3>Model &amp; Evaluation Project Registry</h3>
+            <p>Centralize model profiles, version histories, ownership, evaluation projects, objectives, dataset references, and scheduled reviews.</p>
+            <div class="module-meta">
+              <div><strong>Manages:</strong> Models, versions, owners, projects, review schedules</div>
+              <div><strong>Connects to:</strong> Benchmark runs and version comparison baselines</div>
+            </div>
           </article>
 
-          <article class="service-card" id="benchmarks">
-            <div class="service-visual">
-              <div class="service-media">
-                <img src="images/card-benchmark.jpg" width="426" height="266" alt="A team reviewing performance charts on a large monitor">
-              </div>
-              <span class="service-badge" aria-hidden="true">
-                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M4 16V8M10 16V5M16 16v-6M4 16h16"/></svg>
-              </span>
+          <article class="module-card">
+            <h3>Benchmark &amp; Test Management</h3>
+            <p>Define reusable benchmark suites, test criteria, metric names, expected conditions, evaluation runs, run notes, and supporting files.</p>
+            <div class="module-meta">
+              <div><strong>Manages:</strong> Suites, criteria, configurations, runs, attachments</div>
+              <div><strong>Connects to:</strong> Registered model versions and result records</div>
             </div>
-            <h3>Benchmark management</h3>
-            <p>Define benchmark configurations once and reuse them, so later runs stay comparable across model versions and workload conditions.</p>
           </article>
 
-          <article class="service-card" id="records">
-            <div class="service-visual">
-              <div class="service-media">
-                <img src="images/card-records.jpg" width="426" height="266" alt="A team gathered around a laptop showing charts and dashboards">
-              </div>
-              <span class="service-badge" aria-hidden="true">
-                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M7 4h10v16H7z"/><path d="M10 8h4M10 12h4M10 16h2"/></svg>
-              </span>
+          <article class="module-card">
+            <h3>Results &amp; Metric Management</h3>
+            <p>Store accuracy, quality scores, latency, throughput, resource observations, error rates, and authorized reviewer comments or corrections.</p>
+            <div class="module-meta">
+              <div><strong>Manages:</strong> Metric values, observations, reviewer annotations</div>
+              <div><strong>Connects to:</strong> Comparison dashboards and approval workflows</div>
             </div>
-            <h3>Evaluation records</h3>
-            <p>Store each run with its dataset reference, metric results, and reviewer notes, inside the evaluation project it belongs to.</p>
           </article>
 
-          <article class="service-card" id="compare">
-            <div class="service-visual">
-              <div class="service-media">
-                <img src="images/card-compare.jpg" width="426" height="266" alt="Two people comparing a model diagram and a visualization on side-by-side monitors">
-              </div>
-              <span class="service-badge" aria-hidden="true">
-                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 16V9M8 16V6M12 16v-4M16 16V7M20 16v-8"/></svg>
-              </span>
+          <article class="module-card">
+            <h3>Comparison &amp; Performance Reporting</h3>
+            <p>Compare recorded metrics across models, versions, benchmarks, and reporting periods with structured dashboards and downloadable reports.</p>
+            <div class="module-meta">
+              <div><strong>Manages:</strong> Cross-version views, historical trends, exports</div>
+              <div><strong>Connects to:</strong> Stored result records and project sign-off</div>
             </div>
-            <h3>Performance comparison</h3>
-            <p>Compare recorded metrics across model versions and keep that comparison with the review history, instead of rebuilding it from scattered files.</p>
+          </article>
+
+          <article class="module-card">
+            <h3>Governance &amp; Access Control</h3>
+            <p>Enforce role-based access for administrators, model owners, evaluators, and reviewers alongside approvals, decisions, and audit logs.</p>
+            <div class="module-meta">
+              <div><strong>Manages:</strong> Roles, permissions, approvals, audit histories</div>
+              <div><strong>Connects to:</strong> Every registry, benchmark, and result action</div>
+            </div>
           </article>
         </div>
+
+        <p class="scope-note">
+          <strong>Application Scope Boundary:</strong> Mirevons focuses on structured evaluation record management, comparison, and governance. Automated benchmark execution, model training, live inference testing, and GPU performance profiling are outside the initial application scope.
+        </p>
+      </div>
+    </section>
+
+    <!-- Section 5: How It Works (Workflow) -->
+    <section class="p-section p-section-soft" id="workflow" aria-labelledby="workflow-title">
+      <div class="container">
+        <div class="p-head">
+          <div>
+            <p class="p-mono p-eyebrow"><span class="dot" aria-hidden="true"></span> How It Works</p>
+            <h2 id="workflow-title">From model registration to review sign-off</h2>
+          </div>
+          <p class="p-head-copy">A consistent four-step workflow keeps every evaluation comparable across teams and releases.</p>
+        </div>
+
+        <div class="workflow-grid">
+          <article class="workflow-step">
+            <span class="workflow-num">01</span>
+            <h3>Register</h3>
+            <p>Create model profiles, versions, and evaluation projects with clear ownership.</p>
+          </article>
+          <article class="workflow-step">
+            <span class="workflow-num">02</span>
+            <h3>Configure</h3>
+            <p>Define reusable benchmark suites, criteria, and dataset references.</p>
+          </article>
+          <article class="workflow-step">
+            <span class="workflow-num">03</span>
+            <h3>Record</h3>
+            <p>Log evaluation runs, metric observations, supporting files, and run notes.</p>
+          </article>
+          <article class="workflow-step">
+            <span class="workflow-num">04</span>
+            <h3>Compare &amp; Review</h3>
+            <p>Compare versions side-by-side, capture approvals and reviewer notes, and export reports.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 6: Technical Architecture -->
+    <section class="p-section" id="architecture" aria-labelledby="arch-title">
+      <div class="container">
+        <div class="p-head">
+          <div>
+            <p class="p-mono p-eyebrow"><span class="dot" aria-hidden="true"></span> Technical Architecture</p>
+            <h2 id="arch-title">Layered PHP/Laravel &amp; SQL architecture</h2>
+          </div>
+          <p class="p-head-copy">Clear separation between the core web application layers and the proposed ecosystem positioning showcase.</p>
+        </div>
+
+        <div class="arch-stack">
+          <article class="arch-layer">
+            <div class="arch-layer-head">
+              <h3>Presentation Layer</h3>
+              <span class="p-mono">Web Interface</span>
+            </div>
+            <p>Responsive web interface for model registries, benchmark configurations, evaluation result views, comparison dashboards, and reporting modules.</p>
+          </article>
+
+          <article class="arch-layer">
+            <div class="arch-layer-head">
+              <h3>Application &amp; Domain Layer</h3>
+              <span class="p-mono">PHP / Laravel</span>
+            </div>
+            <p>Authentication, role-based access control, validation, model and benchmark administration, evaluation workflows, activity logging, and report generation.</p>
+          </article>
+
+          <article class="arch-layer">
+            <div class="arch-layer-head">
+              <h3>Data Layer</h3>
+              <span class="p-mono">SQL Database</span>
+            </div>
+            <p>Structured relational records across core entities:</p>
+            <div class="arch-entities">
+              <span>Users</span>
+              <span>Roles</span>
+              <span>Teams</span>
+              <span>Models</span>
+              <span>Model Versions</span>
+              <span>Evaluation Projects</span>
+              <span>Benchmark Suites</span>
+              <span>Benchmark Definitions</span>
+              <span>Dataset References</span>
+              <span>Evaluation Runs</span>
+              <span>Metric Definitions</span>
+              <span>Result Records</span>
+              <span>Environment References</span>
+              <span>Review Comments</span>
+              <span>Approvals</span>
+              <span>Reports</span>
+              <span>Audit Logs</span>
+            </div>
+          </article>
+
+          <aside class="arch-boundary" aria-label="Technical Showcase Layer boundary">
+            <div class="arch-layer-head">
+              <h3>Technical Showcase Layer (Separate — Positioning Only)</h3>
+              <span class="p-badge p-badge-proposed">Positioning Only</span>
+            </div>
+            <p>Visually and architecturally separated from the core PHP/Laravel application. The NVIDIA ecosystem technologies shown below are for technical positioning and ecosystem awareness only—they are not implemented, integrated, or deployed components of Mirevons.</p>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 7: Technology Foundation — NVIDIA Technical Showcase -->
+    <section class="p-section p-section-soft" id="technology-foundation" aria-labelledby="tech-title">
+      <div class="container">
+        <div class="p-head">
+          <div>
+            <p class="p-mono p-eyebrow"><span class="dot" aria-hidden="true"></span> Technology Foundation</p>
+            <h2 id="tech-title">NVIDIA Technical Showcase</h2>
+          </div>
+          <p class="p-head-copy">Ecosystem positioning reference illustrating how Mirevons relates to broader AI inference and benchmarking tooling.</p>
+        </div>
+
+        <div class="disclaimer-banner" role="note">
+          The following NVIDIA technologies are presented exclusively as a technical showcase illustrating Mirevons' positioning within the broader AI evaluation and inference ecosystem. They are not currently implemented, integrated, or deployed components of Mirevons' core web application.
+        </div>
+
+        <div class="tech-grid">
+          <article class="tech-card">
+            <div class="tech-card-head">
+              <h3>NeMo</h3>
+              <span class="p-badge p-badge-proposed">PROPOSED</span>
+            </div>
+            <p>NVIDIA framework for developing and customizing generative AI applications.</p>
+          </article>
+
+          <article class="tech-card">
+            <div class="tech-card-head">
+              <h3>NVIDIA Dynamo</h3>
+              <span class="p-badge p-badge-proposed">PROPOSED</span>
+            </div>
+            <p>NVIDIA's inference serving and orchestration framework for distributed AI inference.</p>
+          </article>
+
+          <article class="tech-card">
+            <div class="tech-card-head">
+              <h3>NIM</h3>
+              <span class="p-badge p-badge-proposed">PROPOSED</span>
+            </div>
+            <p>NVIDIA inference microservices for deploying AI models.</p>
+          </article>
+
+          <article class="tech-card">
+            <div class="tech-card-head">
+              <h3>Triton</h3>
+              <span class="p-badge p-badge-proposed">PROPOSED</span>
+            </div>
+            <p>NVIDIA inference server for deploying and serving AI models.</p>
+          </article>
+
+          <article class="tech-card">
+            <div class="tech-card-head">
+              <h3>TensorRT-LLM</h3>
+              <span class="p-badge p-badge-proposed">PROPOSED</span>
+            </div>
+            <p>NVIDIA library for optimizing large language model inference.</p>
+          </article>
+
+          <article class="tech-card">
+            <div class="tech-card-head">
+              <h3>AIPerf</h3>
+              <span class="p-badge p-badge-proposed">PROPOSED</span>
+            </div>
+            <p>NVIDIA benchmarking tool for evaluating AI inference performance.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 8: Governance & Enterprise Readiness -->
+    <section class="p-section" id="governance" aria-labelledby="gov-title">
+      <div class="container">
+        <div class="p-head">
+          <div>
+            <p class="p-mono p-eyebrow"><span class="dot" aria-hidden="true"></span> Governance &amp; Enterprise Readiness</p>
+            <h2 id="gov-title">Built for accountable evaluation records</h2>
+          </div>
+          <p class="p-head-copy">Structured permissions, decision history, and relational traceability across every model assessment.</p>
+        </div>
+
+        <div class="gov-grid">
+          <article class="gov-card">
+            <h3>Evaluation Data Governance</h3>
+            <p>Structured benchmark definitions, evaluation results, and model version records.</p>
+          </article>
+          <article class="gov-card">
+            <h3>Access &amp; Accountability</h3>
+            <p>Role-based permissions and activity logs across evaluation management workflows.</p>
+          </article>
+          <article class="gov-card">
+            <h3>Information Traceability</h3>
+            <p>Preserved relationships between models, benchmarks, evaluation runs, metrics, and review decisions.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 9: Advanced Technology Roadmap — Q3–Q4 Plan -->
+    <section class="roadmap-section" id="roadmap" aria-labelledby="roadmap-title">
+      <div class="container">
+        <div class="p-head">
+          <div>
+            <p class="p-mono p-eyebrow is-light">// ROADMAP</p>
+            <h2 id="roadmap-title">Advanced Technology Roadmap — Q3–Q4 Plan</h2>
+          </div>
+          <p class="p-head-copy">Planned Milestones &amp; Development Stages.</p>
+        </div>
+
+        <div class="roadmap-grid">
+          <article class="roadmap-card">
+            <div class="roadmap-card-top">
+              <span class="roadmap-num">01</span>
+              <span class="p-badge p-badge-planned">PLANNED</span>
+            </div>
+            <h3>Core Evaluation Registry Foundation</h3>
+            <p>Establish structured PHP/Laravel and SQL workflows for model profiles, version tracking, ownership assignment, and evaluation project management.</p>
+          </article>
+
+          <article class="roadmap-card">
+            <div class="roadmap-card-top">
+              <span class="roadmap-num">02</span>
+              <span class="p-badge p-badge-planned">PLANNED</span>
+            </div>
+            <h3>Reusable Benchmark Suite Architecture</h3>
+            <p>Standardize benchmark definitions, evaluation criteria, dataset references, and run configuration records across repeated model assessments.</p>
+          </article>
+
+          <article class="roadmap-card">
+            <div class="roadmap-card-top">
+              <span class="roadmap-num">03</span>
+              <span class="p-badge p-badge-planned">PLANNED</span>
+            </div>
+            <h3>Multi-Version Metric &amp; Comparison Dashboards</h3>
+            <p>Expand comparative reporting views across model versions, quality scores, latency, throughput, error rates, and historical review periods.</p>
+          </article>
+
+          <article class="roadmap-card">
+            <div class="roadmap-card-top">
+              <span class="roadmap-num">04</span>
+              <span class="p-badge p-badge-planned">PLANNED</span>
+            </div>
+            <h3>Governance, Approvals &amp; Audit Traceability</h3>
+            <p>Strengthen role-based access controls, evaluation approval workflows, reviewer decision records, and change audit histories.</p>
+          </article>
+
+          <article class="roadmap-card">
+            <div class="roadmap-card-top">
+              <span class="roadmap-num">05</span>
+              <span class="p-badge p-badge-planned">PLANNED</span>
+            </div>
+            <h3>Inference Benchmarking Ecosystem Feasibility</h3>
+            <p>Assess architectural compatibility with external inference benchmarking and serving workflows (including AIPerf, Triton, and NIM evaluation criteria) without disrupting core record management.</p>
+          </article>
+
+          <article class="roadmap-card">
+            <div class="roadmap-card-top">
+              <span class="roadmap-num">06</span>
+              <span class="p-badge p-badge-planned">PLANNED</span>
+            </div>
+            <h3>Enterprise Workspace &amp; Reporting Expansion</h3>
+            <p>Evaluate multi-team workspace isolation, expanded downloadable report formats, and long-term evaluation archive retention strategies.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 10: Role-Based Use Cases -->
+    <section class="p-section" id="use-cases" aria-labelledby="usecases-title">
+      <div class="container">
+        <div class="p-head">
+          <div>
+            <p class="p-mono p-eyebrow"><span class="dot" aria-hidden="true"></span> Role-Based Use Cases</p>
+            <h2 id="usecases-title">Designed for every team in the evaluation loop</h2>
+          </div>
+          <p class="p-head-copy">Clear responsibilities across engineering, quality assurance, and model ownership.</p>
+        </div>
+
+        <div class="role-grid">
+          <article class="role-card">
+            <h3>ML Engineers &amp; MLOps Teams</h3>
+            <p>Register new model versions, associate them with shared benchmarks, and review whether updates improved tracked metrics.</p>
+          </article>
+          <article class="role-card">
+            <h3>AI QA &amp; Evaluation Specialists</h3>
+            <p>Keep quality, reliability, and workload observations alongside dataset references and review notes in one structured run record.</p>
+          </article>
+          <article class="role-card">
+            <h3>Research Leads &amp; Model Owners</h3>
+            <p>Review side-by-side version comparisons before promotion decisions and keep the rationale attached to the run.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 11: Final Product CTA -->
+    <section class="p-final-cta" aria-labelledby="final-cta-title">
+      <div>
+        <p class="p-mono p-eyebrow is-light"><span class="dot" aria-hidden="true"></span> Workspace Access</p>
+        <h2 id="final-cta-title">Open the Mirevons Evaluation Workspace</h2>
+      </div>
+      <div class="p-final-actions">
+        <a class="btn" href="https://client.mirevons.net/" target="_blank" rel="noopener noreferrer">
+          Launch Workspace
+          <span class="btn-arrow" aria-hidden="true">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7"/><path d="M8 7h9v9"/></svg>
+          </span>
+        </a>
+        <a class="p-cta-secondary" href="#overview">Back to Overview</a>
       </div>
     </section>
   </main>
@@ -139,34 +703,6 @@
     </div>
   </footer>
 
-  <script>
-    const nav = document.querySelector("#site-nav");
-    const burger = document.querySelector(".burger");
-    const header = document.querySelector(".site-header");
-
-    function setMenu(open) {
-      nav.classList.toggle("is-open", open);
-      burger.classList.toggle("is-open", open);
-      burger.setAttribute("aria-expanded", String(open));
-      burger.setAttribute("aria-label", open ? "Close menu" : "Open menu");
-      document.body.classList.toggle("nav-lock", open);
-    }
-
-    burger.addEventListener("click", () => {
-      setMenu(!nav.classList.contains("is-open"));
-    });
-
-    nav.querySelectorAll("a").forEach((link) => {
-      link.addEventListener("click", () => setMenu(false));
-    });
-
-    document.addEventListener("keydown", (event) => {
-      if (event.key === "Escape" && nav.classList.contains("is-open")) setMenu(false);
-    });
-
-    window.addEventListener("scroll", () => {
-      header.classList.toggle("is-stuck", window.scrollY > 8);
-    }, { passive: true });
-  </script>
+  <script src="js/product.js?v=1"></script>
 </body>
 </html>
